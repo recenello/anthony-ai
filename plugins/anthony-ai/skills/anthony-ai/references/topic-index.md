@@ -30,7 +30,7 @@ Each lesson's full text is in its challenge file, under "Anthony's full text". S
 
 ## Workshop Q&A bank
 
-Real questions from Anthony's Sunday workshops, April–December 2026, with his answers. Each line below is one question. The full answer is under the same Q number in references/workshop-qa/workshop-[date].md, which also has the replay link and the time in the replay. Member names have been removed. Never retell another member's story. Use only Anthony's answer.
+What Anthony answered at his Sunday workshops, April–December 2026. Each line below is one topic. The full answer is under the same Q number in references/workshop-qa/workshop-[date].md, which also has the replay link and the time in the replay. Member names have been removed. Never retell another member's story. Use only Anthony's answer.
 
 Q001 | 2026-04-19 | How the weekly workshops are structured | also: Whether AI's first answer on where to find your people is enough; How narrow to go on a shared faith
 Q002 | 2026-04-19 | Getting started: Lesson 1 and the soulmate archetype
