@@ -1,0 +1,8 @@
+{
+  "name": "recenello",
+  "description": "Anthony AI, for members of Anthony Recenello's program",
+  "owner": { "name": "Anthony Recenello" },
+  "plugins": [
+    { "name": "anthony-ai", "source": "./plugins/anthony-ai", "description": "Coaches you through every challenge, remembers who you meet, and reminds you before each one is due" }
+  ]
+}
