@@ -34,7 +34,7 @@ Drifted off into thought? That's normal. Back to the top.
 ## Lesson 10 in five minutes
 
 - **The thesis.** "Attraction is not a set of behaviors. It is a state that produces behaviors." The whole lesson is subtraction. There's nothing to add.
-- **You're protecting yourself.** Rushing, criticizing, ranking, anxiety: the same thing wearing different clothes. The guard dog is barking at the mailman.
+- **You're protecting yourself.** Rushing, criticizing, ranking, anxiety: the same thing wearing different clothes. The fear is real. The threat behind it is not.
 - **What it costs.** They can't be curious while they're protecting, and curiosity is the basis of being good with people.
 - **Giving or protecting.** Every action is one or the other. Label which one it is, and they can switch it. Never think protect. Think give.
 - **Acknowledge life.** Arguing with fear doesn't stop it. "I'm living life right now" is a fact it can't dispute.
@@ -250,19 +250,9 @@ That machinery is still fully installed and still firing. It just fires now at a
 
 **The fear is real. The threat behind it is not.** Nothing updated the alarm.
 
-### The dog and the mailman
-
-Here's the picture I want you to keep.
-
-You've got a guard dog in your house and he's losing his mind. Barking, hackles up, the whole thing. You're convinced there's an intruder.
-
-It's the mailman. It's just the mailman, with your mail, like every day.
-
-That's what's happening when the text doesn't come back. Your system has gone to full alert over the mail. **And the dog isn't lying to you — he's doing exactly what he was trained to do. He's just wrong about what's outside.**
-
 ### Fear is contagious
 
-One more thing about that dog, and this is the part that costs you the most.
+One more thing about that fear, and this is the part that costs you the most.
 
 **When you walk around protecting, you're broadcasting to everybody near you that they should protect too.** They feel it, they close up, and then their closing up confirms your original read.
 
